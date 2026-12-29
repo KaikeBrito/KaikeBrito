@@ -98,7 +98,7 @@ Ferramentas com que trabalhei no CI/CD do Serpro:
 
 <div align="center">
   <img src="assets/proj-stroke.svg" width="49%" alt="Stroke AI Platform" />
-  <img src="assets/proj-mathmatch.svg" width="49%" alt="MathMatch" />
+  <a href="https://github.com/KaikeBrito/MathMatch"><img src="assets/proj-mathmatch.svg" width="49%" alt="MathMatch" /></a>
   <a href="https://github.com/KaikeBrito/projeto_aurum"><img src="assets/proj-aurum.svg" width="49%" alt="Aurum" /></a>
   <a href="https://github.com/KaikeBrito/an-lise_explorat-ria_dados_ecommerce_brasileiro"><img src="assets/proj-ecommerce.svg" width="49%" alt="E-commerce Olist" /></a>
 </div>
