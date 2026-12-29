@@ -97,10 +97,10 @@ Ferramentas com que trabalhei no CI/CD do Serpro:
 ## 🏆 Projetos em destaque
 
 <div align="center">
-  <img src="assets/proj-stroke.svg" width="49%" alt="Stroke AI Platform" />
+  <a href="https://github.com/KaikeBrito/stroke-ai"><img src="assets/proj-stroke.svg" width="49%" alt="Stroke AI Platform" /></a>
   <a href="https://github.com/KaikeBrito/MathMatch"><img src="assets/proj-mathmatch.svg" width="49%" alt="MathMatch" /></a>
   <a href="https://github.com/KaikeBrito/projeto_aurum"><img src="assets/proj-aurum.svg" width="49%" alt="Aurum" /></a>
-  <a href="https://github.com/KaikeBrito/an-lise_explorat-ria_dados_ecommerce_brasileiro"><img src="assets/proj-ecommerce.svg" width="49%" alt="E-commerce Olist" /></a>
+  <a href="https://github.com/KaikeBrito/analise-ecommerce-olist"><img src="assets/proj-ecommerce.svg" width="49%" alt="E-commerce Olist" /></a>
 </div>
 
 ## 📊 Analytics & Consistência
